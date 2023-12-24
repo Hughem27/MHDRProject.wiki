@@ -14,7 +14,7 @@ Allows users to add, edit, and delete products.
 Features integration with exchange rate APIs for dynamic pricing.
 Responsive Design: Aesthetically pleasing and responsive design across various devices.
 
-#The interface 
+### The interface 
 # 
 ![datrep](https://github.com/Hughem27/MHDRProject/assets/84244498/4c04c0b7-93c2-403b-8392-46f03de37813)
 
