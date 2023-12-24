@@ -5,7 +5,7 @@ Welcome to the My Data Rep Project "Marks Kwik-E-Mart" wiki!
 Showcases products with images, descriptions, and pricing.
 
 ### User Authentication
-Secure login and registration functionality for users.
+Secure login and registration functionality for users with Encryption
 
 ### Product Management
 Allows users to add, edit, and delete products.
