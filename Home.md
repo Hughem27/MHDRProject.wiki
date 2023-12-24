@@ -13,3 +13,5 @@ Allows users to add, edit, and delete products.
 ### API Integration
 Features integration with exchange rate APIs for dynamic pricing.
 Responsive Design: Aesthetically pleasing and responsive design across various devices.
+
+# 
