@@ -23,7 +23,7 @@ You can from there add in more products, users and edit and delete products.
 You can also view current exchange rates in the Rates tab.
 
 
-#  The interface 
+#  The Interface 
 # 
 ![datrep](https://github.com/Hughem27/MHDRProject/assets/84244498/4c04c0b7-93c2-403b-8392-46f03de37813)
 
