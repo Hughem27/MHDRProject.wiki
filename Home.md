@@ -14,7 +14,16 @@ Allows users to add, edit, and delete products.
 Features integration with exchange rate APIs for dynamic pricing.
 Responsive Design: Aesthetically pleasing and responsive design across various devices.
 
-### The interface 
+# To Get Started
+In order to get started you will be brought to the home page, from there you can browse products in the shop tab , learn more about the store in the about us tab, if you're staff you can login using the login feature in the navigation tab, there you can login with credentials 
+User: admin1
+Pass: admin1 
+
+You can from there add in more products, users and edit and delete products.
+You can also view current exchange rates in the Rates tab.
+
+
+#  The interface 
 # 
 ![datrep](https://github.com/Hughem27/MHDRProject/assets/84244498/4c04c0b7-93c2-403b-8392-46f03de37813)
 
